@@ -27,6 +27,7 @@
 
 - [プロジェクトページ | IPA](https://www.ipa.go.jp/jinzai/mitou/it/2024/gaiyou-sg-2.html)
 - [資料](https://github.com/horizon2038/mitou-documentation) — 提案書 / 二次面接プレゼンスライド / 成果報告書
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
 - 成果物: [A9N](https://github.com/horizon2038/A9N) / [Nun](https://github.com/horizon2038/Nun) / [A9NLoader](https://github.com/horizon2038/A9NLoader)
 
 ### 2023年度
